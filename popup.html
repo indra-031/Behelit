@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Behelit</title>
+  <link rel="stylesheet" href="popup.css">
+  <script src="payloads.js"></script>
+</head>
+<body>
+  <div id="container">
+    <div class="header">
+      <h2>⚔️ Behelit v2.0</h2>
+      <div class="status-container">
+        <span id="statusText">ENABLED</span>
+        <button id="toggleBtn" class="btn-on">🔴 OFF</button>
+      </div>
+    </div>
+    
+    <div id="log-count"></div>
+    
+    <div class="button-group">
+      <button id="clearBtn">🗑️ Clear Logs</button>
+      <button id="downloadBtn">📥 Download JSON</button>
+    </div>
+    <hr>
+
+    <div id="logs-container">
+      <div id="logs-list"></div>
+    </div>
+
+    <hr>
+    <h4>🧪 Manual Payload Injection</h4>
+    
+    <label for="payloadSelect">Select Payload:</label>
+    <select id="payloadSelect"></select>
+    
+    <input type="text" id="payloadInput" placeholder="e.g. <img src=x onerror=alert(1)>">
+    <button id="injectBtn">💉 Inject into Page</button>
+    <div id="injectStatus"></div>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>
